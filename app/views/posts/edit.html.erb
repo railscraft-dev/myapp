@@ -1,0 +1,7 @@
+<%= form_with model: @post do |form| %>
+  <%= form.label :title, "제목", class: "block font-bold" %>
+  <%= form.text_field :title, class: "block w-full rounded border p-3" %>
+  <%= form.label :content, "내용", class: "mt-4 block font-bold" %>
+  <%= form.text_area :content, class: "block w-full rounded border p-3" %>
+  <%= form.submit "게시물 수정", class: "block md:inline-block mt-4 bg-blue-600 text-white px-4 py-3 rounded shadow" %>
+<% end %>

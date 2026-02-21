@@ -1,0 +1,9 @@
+<p class="text-xl border shadow p-4 mt-4"><%= @post.id %>. <%= @post.title %>
+  <br />
+  <%= @post.content %>
+  <div class="flex gap-4 mt-4">
+    <%= link_to "수정", "/posts/#{@post.id}/edit", class: "rounded border p-2 text-gray-500" %>
+    <%= button_to "삭제", "/posts/#{@post.id}", method: :delete, class: "rounded border p-2 text-gray-500" %>
+    <%= link_to "목록", "/posts/", class: "rounded border p-2 text-gray-500" %>
+  </div>
+</p>

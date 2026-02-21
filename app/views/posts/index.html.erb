@@ -1,0 +1,12 @@
+<h1 class="text-3xl font-bold">게시글 목록</h1>
+<% @posts.each do |post| %>
+  <%= link_to post_path(post), class: "block border shadow p-4 mt-4" do %>
+    <h3 class="text-xl font-bold"><%= post.id %>. <%= post.title %></h3>
+    <p class="text-gray-500"><%= post.content %></p>
+<% end %>
+  <div class="flex gap-4 mt-4">
+    <%= link_to "수정", edit_post_path(post), class: "rounded border p-2 text-gray-500" %>
+    <%= button_to "삭제", post, method: :delete, class: "rounded border p-2 text-gray-500" %>
+   </div>
+<% end %>
+<%= link_to "새 게시물 추가", new_post_path, class: "block md:inline-block mt-4 bg-blue-600 text-white px-4 py-2 rounded shadow" %>
